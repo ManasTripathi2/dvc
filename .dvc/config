@@ -1,0 +1,4 @@
+[core]
+    remote = dvc01
+['remote "dvc01"']
+    url = ../S3
